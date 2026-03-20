@@ -1,0 +1,31 @@
+JOB SCHEDULING PROBLEM
+
+Job List (JobID, Deadline, Profit):
+J1   Deadline:2   Profit:100
+J3   Deadline:2   Profit:27
+J4   Deadline:1   Profit:25
+J2   Deadline:1   Profit:19
+J5   Deadline:3   Profit:15
+
+Scheduling Steps:
+Jobs sorted by profit (descending):
+Checking job J1 (Deadline=2, Profit=100)
+Placed job J1 in slot 2
+Checking job J3 (Deadline=2, Profit=27)
+Placed job J3 in slot 1
+Checking job J4 (Deadline=1, Profit=25)
+No slot available for job J4
+Checking job J2 (Deadline=1, Profit=19)
+No slot available for job J2
+Checking job J5 (Deadline=3, Profit=15)
+Placed job J5 in slot 3
+
+Final Job Schedule:
+Slot 1 : J3
+Slot 2 : J1
+Slot 3 : J5
+
+Total Profit: 142
+
+Time Complexity: O(n log n + n*d)
+Where n = number of jobs, d = maximum deadline
